@@ -1,0 +1,22 @@
+# Unreal Engine generated directories
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# IDE — Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.opensdf
+*.sdf
+*.suo
+*.ipch
+*.VC.db
+*.VC.opendb
+
+# IDE — VS Code
+.vscode/
